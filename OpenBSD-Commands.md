@@ -22,7 +22,7 @@ Find out your USB device name.
 
 To get more info about sd2 (my usb pen), type:
 
-`# dmesg | grep sd0`
+`# dmesg | grep sd2`
 
 sample outputs:
 
