@@ -39,5 +39,34 @@ The following command shows more information about sd2:
 `# disklabel sd2`
 
 sample outputs:
-`
+
+`# /dev/rsd0c:
+type: SCSI
+disk: SCSI disk
+label: BIWIN SSD       
+duid: 347515598e1defcf
+flags:
+bytes/sector: 512
+sectors/track: 63
+tracks/cylinder: 255
+sectors/cylinder: 16065
+cylinders: 3828
+total sectors: 61500000
+boundstart: 64
+boundend: 61496820
+drivedata: 0`
+
+`16 partitions:
+#                size           offset  fstype [fsize bsize  cpg]
+  a:          4208960               64  4.2BSD   2048 16384    1 # /
+  b:          1044231          4209024    swap                   # none
+  c:         61500000                0  unused                   
+  d:          8401952          5253280  4.2BSD   2048 16384    1 # /home
+  e:          2088448         13655232  4.2BSD   2048 16384    1 # /tmp
+  f:          6281408         15743680  4.2BSD   2048 16384    1 # /usr
+  g:          8385952         22025088  4.2BSD   2048 16384    1 # /usr/local
+  h:          2088448         30411040  4.2BSD   2048 16384    1 # /usr/X11R6
+  i:          4192960         32499488  4.2BSD   2048 16384    1 # /var
+  j:          4192960         36692448  4.2BSD   2048 16384    1 # /var/log`
+
 
