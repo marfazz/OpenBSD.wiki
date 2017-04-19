@@ -1,0 +1,3 @@
+**Become Root** 
+
+`$ `doas su``
