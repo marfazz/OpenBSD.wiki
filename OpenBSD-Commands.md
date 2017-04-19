@@ -1,3 +1,3 @@
 **Become Root** 
 
-`$ `doas su``
+`$ doas su`
