@@ -12,9 +12,9 @@ Use signify along with the corresponding SHA256.sig file to cryptographically ve
 
 Sample outoputs:
 
-`Signature Verified
+`Signature Verified`
 
-minirootXX.fs: OK`
+`minirootXX.fs: OK`
 
 Find out your USB device name.
 
