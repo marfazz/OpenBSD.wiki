@@ -10,9 +10,11 @@ Use signify along with the corresponding SHA256.sig file to cryptographically ve
 
 `$ signify -Cp /etc/signify/openbsd-XX-base.pub -x SHA256.sig miniroot*.fs`
 
-Signature Verified
+Sample outoputs:
 
-minirootXX.fs: OK
+`Signature Verified
+
+minirootXX.fs: OK`
 
 Find out your USB device name.
 
@@ -31,5 +33,11 @@ sd2: 14772MB, 512 bytes/sector, 30253056 sectors
 sd2 detached
 sd2 at scsibus5 targ 1 lun 0: <Verbatim, STORE N GO, 5.00> SCSI4 0/direct removable serial.18a503026B20EC3A9957
 sd2: 14772MB, 512 bytes/sector, 30253056 sectors
+
+The following command shows more information about sd2:
+
+`# disklabel sd2`
+
+sample outputs:
 `
 
