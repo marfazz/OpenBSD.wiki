@@ -1,4 +1,4 @@
-# OpenBSD on PC Engines APU2
+
 
 This is a writeup on getting OpenBSD running on PC Engines APU2.
 
