@@ -18,4 +18,7 @@ Find out your USB device name.
 
 `# sysctl hw.disknames`
 
+`hw.disknames=sd0:347515598e1defcf,sd1:,sd2:29cca5216f57ff85`
+
+
 
