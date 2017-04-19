@@ -57,7 +57,7 @@ boundend: 61496820
 drivedata: 0`
 
 `16 partitions:
-#                size           offset  fstype [fsize bsize  cpg]
+               size           offset  fstype [fsize bsize  cpg]
   a:          4208960               64  4.2BSD   2048 16384    1 # /
   b:          1044231          4209024    swap                   # none
   c:         61500000                0  unused                   
