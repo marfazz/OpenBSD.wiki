@@ -20,9 +20,16 @@ Find out your USB device name.
 
 `hw.disknames=sd0:347515598e1defcf,sd1:,sd2:29cca5216f57ff85`
 
-To get more info about sd0 (my usb pen), type:
+To get more info about sd2 (my usb pen), type:
 
 `# dmesg | grep sd0`
 
+sample outputs:
 
+`sd2 at scsibus5 targ 1 lun 0: <Verbatim, STORE N GO, 5.00> SCSI4 0/direct removable serial.18a503026B20EC3A9957
+sd2: 14772MB, 512 bytes/sector, 30253056 sectors
+sd2 detached
+sd2 at scsibus5 targ 1 lun 0: <Verbatim, STORE N GO, 5.00> SCSI4 0/direct removable serial.18a503026B20EC3A9957
+sd2: 14772MB, 512 bytes/sector, 30253056 sectors
+`
 
