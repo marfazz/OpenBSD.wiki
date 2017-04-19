@@ -56,8 +56,8 @@ boundstart: 64
 boundend: 61496820
 drivedata: 0`
 
-`16 partitions:
-               size           offset  fstype [fsize bsize  cpg]
+16 partitions:
+  #             size           offset  fstype [fsize bsize  cpg]
   a:          4208960               64  4.2BSD   2048 16384    1 # /
   b:          1044231          4209024    swap                   # none
   c:         61500000                0  unused                   
@@ -67,6 +67,6 @@ drivedata: 0`
   g:          8385952         22025088  4.2BSD   2048 16384    1 # /usr/local
   h:          2088448         30411040  4.2BSD   2048 16384    1 # /usr/X11R6
   i:          4192960         32499488  4.2BSD   2048 16384    1 # /var
-  j:          4192960         36692448  4.2BSD   2048 16384    1 # /var/log`
+  j:          4192960         36692448  4.2BSD   2048 16384    1 # /var/log
 
 
