@@ -1,4 +1,4 @@
-
+This project was put together by [elad](https://github.com/elad)
 
 This is a writeup on getting OpenBSD running on PC Engines APU2.
 
