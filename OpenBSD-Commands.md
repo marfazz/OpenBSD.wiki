@@ -14,5 +14,8 @@ Signature Verified
 
 minirootXX.fs: OK
 
+Find out your USB device name.
+
+`# sysctl hw.disknames`
 
 
